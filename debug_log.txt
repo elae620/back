@@ -1,0 +1,11 @@
+Person::update - Exception: Only variables should be passed by reference
+Person::update - Exception: Only variables should be passed by reference
+Person::update - Exception: Only variables should be passed by reference
+Person::update - Exception: Only variables should be passed by reference
+Person::update - Exception: Only variables should be passed by reference
+Person::update - Exception: Only variables should be passed by reference
+Person::update - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_bd`.`contact`, CONSTRAINT `fk_CU` FOREIGN KEY (`id_user`) REFERENCES `user` (`id_user`) ON DELETE CASCADE ON UPDATE CASCADE)
+Person::update - ID: 6, ID_USER: 0
+Person::update - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_bd`.`contact`, CONSTRAINT `fk_CU` FOREIGN KEY (`id_user`) REFERENCES `user` (`id_user`) ON DELETE CASCADE ON UPDATE CASCADE)
+Person::update - ID: 6, ID_USER: 0
+Person::update - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_bd`.`contact`, CONSTRAINT `fk_CU` FOREIGN KEY (`id_user`) REFERENCES `user` (`id_user`) ON DELETE CASCADE ON UPDATE CASCADE)
